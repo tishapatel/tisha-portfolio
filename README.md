@@ -1,4 +1,5 @@
 # Tisha Patel | Personal Portfolio
+Link to Site: https://tisha-portfolio-vert.vercel.app/ 
 
 A personal portfolio website showcasing my technical skills, academic projects, and experience as a Computer Science student at Ontario Tech University.
 
